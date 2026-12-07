@@ -540,7 +540,7 @@
     <div class="editorial-card rounded-3xl max-w-md w-full p-6 space-y-4 text-center shadow-2xl">
       <div class="w-14 h-14 mx-auto rounded-full sand-box text-orange-800 flex items-center justify-center text-2xl">✒️</div>
       <h3 class="serif-display text-2xl font-bold">الدخول إلى غرفة التحرير</h3>
-      <p class="ink-muted text-xs">أدخل رمز التحرير (الافتراضي: <span class="font-bold text-orange-800">2026</span>) لإدارة مدونة مصطفى محمد قنام</p>
+      <p class="ink-muted text-xs">أدخل رمز التحرير الخاص بالكاتب لإدارة مدونة مصطفى محمد قنام</p>
       <form id="edPinForm" class="space-y-3">
         <input id="edPinInput" type="password" required placeholder="••••" class="input-editorial w-full px-4 py-2.5 rounded-xl text-center font-bold tracking-widest" />
         <div class="flex gap-2">
@@ -1106,7 +1106,7 @@
           switchPage('editorcms');
           toast('✒️ مرحباً بك يا أستاذ مصطفى في غرفة التحرير');
         } else {
-          toast('❌ رمز التحرير غير صحيح (الافتراضي 2026)');
+          toast('❌ رمز التحرير غير صحيح، يرجى المحاولة مرة أخرى');
         }
       });
 
